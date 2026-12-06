@@ -1,0 +1,49 @@
+==================================================
+EXPENSE SHARING SYSTEM - PROJECT REPORT
+==================================================
+
+1. PROJECT OVERVIEW
+------------------------------
+This project is designed to share expenses fairly among group members.
+It includes expense calculations, contribution analysis, balance tracking, settlements, and data visualization.
+
+2. EXPENSE SUMMARY
+------------------------------
+Total Bill: Rs. 2500
+Participants: 4
+Equal Share Per Person: Rs. 625.00
+Total Contributions: Rs. 2500
+Refund Amount: Rs. 500
+Remaining Bill: Rs. 2000
+
+3. TESTING SUMMARY
+------------------------------
+Total Test Cases: 7
+Passed Tests: 7
+Failed Tests: 0
+Success Rate: 100.00%
+
+4. INDIVIDUAL TEST RESULTS
+------------------------------
+1. Equal Expense Split - PASS
+2. Contribution Validation - PASS
+3. Member Share Validation - PASS
+4. Refund Validation - PASS
+5. Missing Payment Detection - PASS
+6. Balance Validation - PASS
+7. Negative Expense Validation - PASS
+
+5. KEY INSIGHTS
+------------------------------
+Each participant's equal share is Rs. 625.00.
+Total contributions recorded: Rs. 2500.
+Refund recorded: Rs. 500.
+Testing success rate: 100.00%.
+
+6. FINAL PROJECT STATUS
+------------------------------
+All test cases passed successfully.
+
+==================================================
+END OF PROJECT REPORT
+==================================================

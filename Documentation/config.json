@@ -1,0 +1,20 @@
+{
+    "project_name": "Expense Sharing System",
+    "project_version": "1.0",
+    "currency": "INR",
+    "splitting_method": "Equal Split",
+    "sample_bill_amount": 2500,
+    "sample_participants": 4,
+    "folders": {
+        "reports": "Reports",
+        "data": "Data",
+        "documentation": "Documentation",
+        "charts": "Charts"
+    },
+    "required_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "openpyxl"
+    ]
+}

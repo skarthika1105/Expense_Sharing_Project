@@ -1,0 +1,51 @@
+
+    EXPENSE SHARING SYSTEM - PROJECT SUMMARY
+    ========================================
+
+    Project Name:
+    Expense Sharing System
+
+    Project Type:
+    Python Data Science Project
+
+    Objective:
+    To develop a system that fairly distributes shared expenses
+    among friends and calculates the amount each person should
+    pay or receive.
+
+    Sample Scenario:
+    Four friends went for lunch.
+
+    Participants:
+    Amy, John, Chris, Alice
+
+    Total Bill:
+    Rs. 2500
+
+    Expense Splitting Method:
+    Equal Expense Sharing
+
+    Technologies Used:
+    Python
+    Pandas
+    NumPy
+    Matplotlib
+    Excel
+
+    Project Features:
+    1. Expense calculation
+    2. Contribution tracking
+    3. Equal expense splitting
+    4. Net balance calculation
+    5. Payment settlement
+    6. Data analysis
+    7. Charts and visualization
+    8. Report generation
+    9. Excel dashboard
+    10. Project documentation
+
+    Project Status:
+    Development in progress.
+
+    ========================================
+    

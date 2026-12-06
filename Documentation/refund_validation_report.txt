@@ -1,0 +1,25 @@
+REFUND VALIDATION REPORT
+=============================================
+
+Refund Records: 0
+Valid Refunds: 0
+Total Refund Amount: 0.00
+Original Bill Amount: 2500.00
+Validation Errors: 0
+Warnings: 0
+
+VALID REFUND DETAILS
+---------------------------------------------
+No valid refund records.
+
+ERROR DETAILS
+---------------------------------------------
+No validation errors.
+
+WARNING DETAILS
+---------------------------------------------
+No warnings.
+
+FINAL STATUS
+---------------------------------------------
+SUCCESS

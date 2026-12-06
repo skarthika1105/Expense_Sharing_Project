@@ -1,0 +1,17 @@
+EXPENSE DATA QUALITY REPORT
+=============================================
+
+Participants: 4
+Original Bill: 2500.00
+Total Contributions: 2500.00
+Validation Errors: 0
+Warnings: 0
+
+ERROR DETAILS
+No validation errors found.
+
+WARNING DETAILS
+No warnings found.
+
+FINAL STATUS
+SUCCESS

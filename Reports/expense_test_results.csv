@@ -1,0 +1,8 @@
+Test Case,Expected,Actual,Status
+Equal Expense Split,625,625.0,PASS
+Contribution Validation,2500,2500.0,PASS
+Member Share Validation,4,4.0,PASS
+Refund Validation,2000,2000.0,PASS
+Missing Payment Detection,0,0.0,PASS
+Balance Validation,0,0.0,PASS
+Negative Expense Validation,Invalid,-100.0,PASS

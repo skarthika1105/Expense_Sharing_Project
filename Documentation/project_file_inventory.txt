@@ -1,0 +1,45 @@
+PROJECT FILE INVENTORY
+========================================
+
+File Name: config.json
+File Type: .json
+File Size: 479 bytes
+----------------------------------------
+File Name: data_quality_report.txt
+File Type: .txt
+File Size: 294 bytes
+----------------------------------------
+File Name: final_project_status_report.txt
+File Type: .txt
+File Size: 859 bytes
+----------------------------------------
+File Name: missed_payment_report.txt
+File Type: .txt
+File Size: 869 bytes
+----------------------------------------
+File Name: project_summary.txt
+File Type: .txt
+File Size: 1069 bytes
+----------------------------------------
+File Name: README.md
+File Type: .md
+File Size: 1990 bytes
+----------------------------------------
+File Name: refund_validation_report.txt
+File Type: .txt
+File Size: 541 bytes
+----------------------------------------
+File Name: required_file_validation.txt
+File Type: .txt
+File Size: 400 bytes
+----------------------------------------
+File Name: requirements.txt
+File Type: .txt
+File Size: 37 bytes
+----------------------------------------
+
+PROJECT SUMMARY
+========================================
+Total Files: 9
+Total Size: 6538 bytes
+Total Size: 6.38 KB

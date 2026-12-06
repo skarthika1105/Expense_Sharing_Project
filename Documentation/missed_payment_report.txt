@@ -1,0 +1,36 @@
+MISSED PAYMENT VALIDATION REPORT
+========================================
+
+Original Bill Amount: ₹2500.00
+Equal Share: ₹625.00
+
+Participant: A
+Expected Share: ₹625.00
+Paid Amount: ₹1000.00
+Outstanding Amount: ₹0.00
+Payment Status: FULLY PAID
+------------------------------
+Participant: J
+Expected Share: ₹625.00
+Paid Amount: ₹600.00
+Outstanding Amount: ₹25.00
+Payment Status: PARTIALLY PAID
+------------------------------
+Participant: C
+Expected Share: ₹625.00
+Paid Amount: ₹400.00
+Outstanding Amount: ₹225.00
+Payment Status: PARTIALLY PAID
+------------------------------
+Participant: Ac
+Expected Share: ₹625.00
+Paid Amount: ₹500.00
+Outstanding Amount: ₹125.00
+Payment Status: PARTIALLY PAID
+------------------------------
+
+SUMMARY
+Fully Paid: 1
+Partially Paid: 3
+Not Paid: 0
+Total Outstanding: ₹375.00
